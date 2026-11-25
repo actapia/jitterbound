@@ -6,6 +6,30 @@ CREATE OR REPLACE FUNCTION dp.pp_ndonut(
   max_retries INTEGER DEFAULT '-1'::INTEGER
 )
  RETURNS geometry
- AS $$
-  SELECT dp.pp_ndonut_constr(inner_radius, outer_radius, the_geom, NULL, n, max_retries) AS donut;
- $$ LANGUAGE SQL;
+ LANGUAGE plpgsql
+AS $function$
+  DECLARE
+    max_dist NUMERIC DEFAULT 0;
+    dist NUMERIC;
+    donut geometry;
+    max_donut geometry;
+  BEGIN
+    WHILE n > 0 LOOP
+      donut = dp.pp_donut(
+        inner_radius,
+        outer_radius,
+        the_geom,
+        max_retries
+      );
+      IF donut IS NOT NULL THEN
+        dist = ST_Distance(donut, the_geom);
+        IF dist >= max_dist THEN
+          max_dist = dist;
+          max_donut = donut;
+        END IF;
+      END IF;
+      n = n - 1;
+    END LOOP;
+    RETURN max_donut;
+  END;
+$function$

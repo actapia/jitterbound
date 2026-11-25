@@ -2,7 +2,7 @@ CREATE OR REPLACE FUNCTION dp.pp_ndonut_constr(
   inner_radius NUMERIC,
   outer_radius NUMERIC,
   the_geom geometry,
-  within_geom geometry DEFAULT NULL,
+  within_geom geometry,
   n INTEGER DEFAULT '4'::INTEGER,
   max_retries INTEGER DEFAULT '-1'::INTEGER
 )

@@ -6,5 +6,6 @@ CREATE OR REPLACE FUNCTION dp.pp_rand_constr(
 )
  RETURNS geometry
  AS $$
-  SELECT dp.pp_donut_constr(0, radius, the_geom, within_geom, max_retries) AS rand;
+  SELECT dp.pp_donut_constr(0, radius, the_geom, within_geom, max_retries) 
+  AS rand;
  $$ LANGUAGE SQL;

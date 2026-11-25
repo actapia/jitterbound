@@ -7,5 +7,6 @@ CREATE OR REPLACE FUNCTION dp.pp_nrand_constr(
 )
  RETURNS geometry
  AS $$
-  SELECT dp.pp_ndonut_constr(0, radius, the_geom, within_geom, n, max_retries) AS rand;
+  SELECT dp.pp_ndonut_constr(0, radius, the_geom, within_geom, n, max_retries) 
+  AS rand;
  $$ LANGUAGE SQL;
