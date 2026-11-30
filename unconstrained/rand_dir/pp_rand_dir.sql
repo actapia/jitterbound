@@ -1,6 +1,6 @@
 CREATE OR REPLACE FUNCTION dp.pp_rand_dir(
   radius NUMERIC,
-  the_geom geometry,
+  the_geom geometry
 )
  RETURNS geometry
  AS $$
