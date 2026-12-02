@@ -28,4 +28,4 @@ AS $function$
     END IF;
     RETURN ST_Translate(the_geom, x, y);
   END
-$function$
+$function$;

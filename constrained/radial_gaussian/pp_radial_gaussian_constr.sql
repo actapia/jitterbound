@@ -28,4 +28,4 @@ AS $function$
     END LOOP;
     return gauss;
   END
-$function$
+$function$;

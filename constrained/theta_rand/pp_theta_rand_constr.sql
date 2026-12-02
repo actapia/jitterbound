@@ -29,4 +29,4 @@ AS $function$
     END LOOP;
     return theta_rand;
   END
-$function$
+$function$;

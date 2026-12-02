@@ -25,4 +25,4 @@ AS $function$
     END LOOP;
     return rand_dir;
   END
-$function$
+$function$;

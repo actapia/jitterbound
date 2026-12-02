@@ -103,4 +103,4 @@ AS $function$
     END LOOP;
     RETURN best_disp;
   END;
-$function$
+$function$;

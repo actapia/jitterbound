@@ -91,4 +91,4 @@ AS $function$
     END LOOP;
     RETURN best_theta_rand;
   END;
-$function$
+$function$;

@@ -20,4 +20,4 @@ AS $function$
     max_retries
     );
   END;
-$function$
+$function$;

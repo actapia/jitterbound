@@ -32,4 +32,4 @@ AS $function$
     END LOOP;
     RETURN max_donut;
   END;
-$function$
+$function$;

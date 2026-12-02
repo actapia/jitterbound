@@ -28,4 +28,4 @@ AS $function$
     END LOOP;
     return disp;
   END
-$function$
+$function$;

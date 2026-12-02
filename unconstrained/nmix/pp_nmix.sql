@@ -35,4 +35,4 @@ AS $function$
       return ST_Centroid(multipoint);
     END IF;
   END;
-$function$
+$function$;

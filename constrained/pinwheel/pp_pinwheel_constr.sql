@@ -26,4 +26,4 @@ AS $function$
     END LOOP;
     return pinwheel;
   END
-$function$
+$function$;

@@ -28,4 +28,4 @@ AS $function$
     END LOOP;
     return tri;
   END
-$function$
+$function$;

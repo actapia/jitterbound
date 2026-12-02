@@ -38,4 +38,4 @@ AS $function$
     END LOOP;
     RETURN max_disp;
   END;
-$function$
+$function$;

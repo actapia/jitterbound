@@ -34,4 +34,4 @@ AS $function$
     END LOOP;
     RETURN max_theta_rand;
   END;
-$function$
+$function$;

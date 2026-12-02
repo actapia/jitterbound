@@ -30,4 +30,4 @@ AS $function$
     END LOOP;
     RETURN donut;
   END;
-$function$
+$function$;
