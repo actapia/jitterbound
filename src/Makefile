@@ -1,5 +1,5 @@
 VERSION = 0.0.1
-SOURCES = $(wildcard */*/*.sql)
+SOURCES = $(wildcard */*/*.sql) $(wildcard misc/*.sql)
 EXTENSION_SCRIPT = pp_constr--$(VERSION).sql
 HEADER = header.sql
 
