@@ -1,0 +1,5 @@
+default_version = '0.0.1'
+comment = 'A library of functions for constrained location obfuscation'
+requires = 'postgis, tablefunc'
+schema = 'dp'
+superuser = false

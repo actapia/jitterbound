@@ -1,0 +1,19 @@
+VERSION = 0.0.1
+SOURCES = $(wildcard */*/*.sql)
+EXTENSION_SCRIPT = pp_constr--$(VERSION).sql
+HEADER = header.sql
+
+all: $(EXTENSION_SCRIPT)
+
+$(EXTENSION_SCRIPT): $(SOURCES) $(HEADER)
+	cp $(HEADER) $@
+	echo >> $@
+	$(foreach sql,$(SOURCES), ( cat $(sql); echo; ) >> $@;)
+
+clean:
+	rm $(EXTENSION_SCRIPT)
+
+install: all
+	$(MAKE) -f Makefile.PGXS install
+
+.PHONY: all clean install
