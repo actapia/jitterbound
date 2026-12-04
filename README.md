@@ -36,7 +36,7 @@ Guide](docs/installation.md).
 
 ## Method families implemented
 
-* Random displacement within a circle (`rand`)
+* [Random displacement within a circle](docs/functions/pp_rand.md) (`rand`)
 * Random direction (`rand_dir`)
 * Donut (`donut`)
 * Gaussian displacement (`gaussian`)
@@ -44,5 +44,5 @@ Guide](docs/installation.md).
 * Pinwheel (`pinwheel`)
 * Theta-Rand (`theta_rand`)
 * NMix (`nmix`)
-* Dispersion (`dispersion`)
+* [Dispersion](docs/functions/pp_dispersion.md) (`dispersion`)
 * Triangular displacement (`traingle`)
