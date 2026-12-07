@@ -6,33 +6,18 @@ CREATE OR REPLACE FUNCTION dp.pp_nmix(
   max_retries INTEGER DEFAULT '-1'::INTEGER
 )
  RETURNS geometry
- LANGUAGE plpgsql
-AS $function$
-  DECLARE
-    pnt geometry;
-    multipoint geometry;
-  BEGIN
-    WHILE n > 0 LOOP
-      pnt = dp.pp_theta_rand(
-          0.5*PI()*quadrant,
-          0.5*PI()*(quadrant+1),
-          radius,
-          the_geom,
-          max_retries
-      );
-      IF pnt IS NOT NULL THEN
-        IF multipoint IS NULL THEN
-          multipoint = pnt;
-        ELSE
-          multipoint = ST_Union(multipoint, pnt);
-        END IF;
-      END IF;
-      n = n - 1;
-    END LOOP;
-    IF multipoint IS NULL THEN
-      return NULL;
-    ELSE
-      return ST_Centroid(multipoint);
-    END IF;
-  END;
-$function$;
+ AS $$
+  WITH pnt AS (
+    SELECT dp.pp_nmix_point(
+      quadrant,
+      radius,
+      n,
+      max_retries
+    ) AS pnt
+  )
+  SELECT ST_Translate(
+    the_geom,
+    ST_X(pnt.pnt),
+    ST_Y(pnt.pnt)
+  ) AS nmix FROM pnt ;
+ $$ LANGUAGE SQL;
