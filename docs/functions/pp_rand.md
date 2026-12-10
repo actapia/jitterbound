@@ -71,3 +71,7 @@ perturbation within a circle" by
   direction but not a random distance.
 * [`pp_gaussian`](pp_gaussian.md), which is based on a Gaussian distribution
   instead of a uniform distribution.
+* [`pp_theta_rand`](pp_theta_rand.md), which displaces geometries using vectors
+  drawn from specified or random segments of the disk of given radius.
+* [`pp_square`](pp_square.md), which displaces geometries using vectors drawn
+  from a square instead of a disk.

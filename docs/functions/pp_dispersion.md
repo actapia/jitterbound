@@ -1,4 +1,4 @@
-## pp_dispersion
+# pp_dispersion
 
 ### Unconstrained
 
@@ -53,13 +53,13 @@ within `within_geom` may take more attempts, depending on the relative size of
 
 ## Attribution
 
-The dispersion algorithm was described by [Wightman et
+The Dispersion algorithm was described by [Wightman et
 al.](https://doi.org/10.1109/LatinCOM.2011.6107399) as a point-based adaptation
 of an areal technique for geographic masking.
 
 ## See also
 
-* [`pp_ndispersion`](pp_ndispersion.md), which generates $n$ points at each step
-  and selects the farthest from `the_geom`.
-* [`pp_rand`](pp_rand.md), which displaces a point only once&mdash;equivalent
-  to setting `second_radius` to `0`.
+* [`pp_ndispersion`](pp_ndispersion.md), which generates $n$ displacement
+  vectors at each step and selects the farthest from `the_geom`.
+* [`pp_rand`](pp_rand.md), which displaces the geometry only
+  once&mdash;equivalent to setting `second_radius` to `0`.
