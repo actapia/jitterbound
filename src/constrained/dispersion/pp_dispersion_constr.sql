@@ -12,6 +12,7 @@ AS $function$
     disp geometry;
     flag BOOLEAN DEFAULT TRUE;
   BEGIN
+    max_retries = max_retries * 2;
     WHILE flag LOOP
       disp = dp.pp_dispersion(first_radius, second_radius, the_geom, 0);
       IF disp IS NOT NULL THEN

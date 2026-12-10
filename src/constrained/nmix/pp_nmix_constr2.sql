@@ -72,6 +72,9 @@ AS $function$
         flag = FALSE;
       ELSE
         translated = NULL;
+        IF retries > 0 THEN
+          retries = retries - 1;
+        END IF;
         flag = retries <> 0;
       END IF;
     END LOOP;

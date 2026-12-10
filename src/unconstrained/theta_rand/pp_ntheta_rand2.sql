@@ -12,12 +12,12 @@ AS $function$
   BEGIN
     angle_a = random()*PI();
     RETURN dp.pp_ntheta_rand(
-    angle_a,
-    angle_a + random()*PI(),
-    radius,
-    the_geom,
-    n,
-    max_retries
+      angle_a,
+      angle_a + random()*PI(),
+      radius,
+      the_geom,
+      n,
+      max_retries
     );
   END;
 $function$;

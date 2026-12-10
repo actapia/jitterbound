@@ -26,6 +26,9 @@ AS $function$
     END IF;
     retries = 2 * max_retries * n;
     WHILE outer_flag LOOP
+      -- By the end of this loop, we should have succeeded at generating an
+      -- outer point at least once, meaning that it is possible to generate such
+      -- points.
       m = n;
       WHILE m > 0 AND retries <> 0 LOOP
         flag = TRUE;
