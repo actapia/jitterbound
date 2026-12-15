@@ -101,7 +101,9 @@ circumstances:
 
 This function is based on the NMix method described [Wightman et
 al.](https://doi.org/10.1109/LatinCOM.2011.6107399). In turn, NMix was based on
-an earlier areal geographic masking technique.
+earlier areal geographic masking techniques described in
+[Krumm](https://doi.org/10.1007/978-3-540-72037-9_8) and [Ardagna et
+al.](https://doi.org/10.1109/TDSC.2009.25)
 
 ## See also
 

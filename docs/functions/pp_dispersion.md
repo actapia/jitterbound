@@ -55,7 +55,9 @@ within `within_geom` may take more attempts, depending on the relative size of
 
 The Dispersion algorithm was described by [Wightman et
 al.](https://doi.org/10.1109/LatinCOM.2011.6107399) as a point-based adaptation
-of an areal technique for geographic masking.
+of areal techniques for geographic masking introduced in
+[Krumm](https://doi.org/10.1007/978-3-540-72037-9_8) and [Ardagna et
+al.](https://doi.org/10.1109/TDSC.2009.25)
 
 ## See also
 

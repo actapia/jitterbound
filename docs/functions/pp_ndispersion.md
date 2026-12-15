@@ -82,7 +82,9 @@ following circumstances:
 This function is based on the NDispersion method described in [Wightman et
 al.](https://doi.org/10.1109/LatinCOM.2011.6107399); it is based on the original
 Dispersion method, described in the same paper, which is, in turn, a point-based
-adaptation of an areal technique for geographic masking.
+adaptation of areal techniques for geographic masking described in
+[Krumm](https://doi.org/10.1007/978-3-540-72037-9_8) and [Ardagna et
+al.](https://doi.org/10.1109/TDSC.2009.25)
 
 ## See also
 
