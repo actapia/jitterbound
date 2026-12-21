@@ -14,6 +14,7 @@ fi
 set -e
 sudo apt update
 sudo NEEDRESTART_MODE=a apt install -y postgresql postgis git make
+sudo service restart postgresql
 sudo -u postgres psql <<EOF 
 CREATE DATABASE gisdb;
 \c gisdb
@@ -21,7 +22,7 @@ CREATE EXTENSION postgis;
 CREATE EXTENSION tablefunc;
 EOF
 if [[ -v GH_TOKEN ]]; then
-    url="https://$GH_TOKEN@github.com/actapia/jitterbound"
+    url="https://oauth2:$GH_TOKEN@github.com/actapia/jitterbound"
 else
     url="https://github.com/actapia/jitterbound"
 fi
