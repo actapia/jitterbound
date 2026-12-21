@@ -14,7 +14,7 @@ fi
 set -e
 sudo apt update
 sudo NEEDRESTART_MODE=a apt install -y postgresql postgis git make
-sudo service restart postgresql
+sudo service postgresql restart
 sudo -u postgres psql <<EOF 
 CREATE DATABASE gisdb;
 \c gisdb
