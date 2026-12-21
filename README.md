@@ -33,19 +33,10 @@ In the `psql` client, you can then list the available functions with
 
 For more complete instructions on installing `pp_constr`, see the [Installation
 Guide](docs/installation.md).
-<!-- 
-## Method families implemented
 
-* [Random displacement within a circle](docs/functions/pp_rand.md) (`rand`)
-* [Random direction](docs/functions/pp_rand_dir.md) (`rand_dir`)
-* [Donut](docs/functions/pp_donut.md) (`donut`)
-* [Gaussian displacement (`gaussian`)
-* Radial Gaussian displacement (`radial_gaussian`)
-* Pinwheel (`pinwheel`)
-* Theta-Rand (`theta_rand`)
-* NMix (`nmix`)
-* [Dispersion](docs/functions/pp_dispersion.md) (`dispersion`)
-* Triangular displacement (`triangle`) -->
+Then, once you have Jitterbound installed, you may want to follow the
+[Jitterbound and Geopandas tutorial](docs/tutorial/geopandas_tutorial.ipynb) for
+an explanation and example of how to use Jitterbound.
 
 ## Method gallery
 
