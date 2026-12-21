@@ -30,7 +30,7 @@ git clone -b "$branch" "$url"
 cd jitterbound/src
 make
 sudo make install
-sudo -u psql <<EOF
+sudo -u postgres psql <<EOF
 \c gisdb
 CREATE EXTENSION jitterbound;
 SELECT dp.jitterbound_version();
