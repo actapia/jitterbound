@@ -1,6 +1,6 @@
 VERSION = 0.0.1
 SOURCES = $(wildcard */*/*.sql) $(wildcard misc/*.sql)
-EXTENSION_SCRIPT = pp_constr--$(VERSION).sql
+EXTENSION_SCRIPT = jitterbound--$(VERSION).sql
 HEADER = header.sql
 
 all: $(EXTENSION_SCRIPT)

@@ -1,18 +1,18 @@
-# pp_constr Installation Guide
+# Jitterbound Installation Guide
 
 This guide aims to provide a more thorough explanation of the installation
-process for the `pp_constr` PostgreSQL extension than the one provided in the
+process for the Jitterbound PostgreSQL extension than the one provided in the
 ["Getting Started"](../README.md#getting-started) section of the main README.
 
 If anything in this guide is unclear, or if you are still having difficulty
 installing the software after reading the guide, please feel free to ask for
 help on the [GitHub Issues
-page](https://github.com/actapia/pp_constr_functions/issues).
+page](https://github.com/actapia/jitterbound/issues).
 
 ## Dependencies
 
 This software has the dependencies listed below. In parentheses are the versions
-of the software with which `pp_constr` has been tested, but the extension will
+of the software with which Jitterbound has been tested, but the extension will
 likely work on some other versions as well.
 
 * PostgreSQL server (18.6)
@@ -22,7 +22,7 @@ likely work on some other versions as well.
 In order to be useful, the software also requires a database containing point
 locations stored as PostGIS `geometry` objects. Additionally, this guide expects
 that Git (2.53.0) and GNU Make (4.4.1) are present for downloading and building 
-`pp_constr`, respectively.
+Jitterbound, respectively.
 
 ### Installing dependency packages (Ubuntu)
 
@@ -81,18 +81,18 @@ CREATE EXTENSION postgis;
 CREATE EXTENSION tablefunc;
 ```
 
-## Installing pp_constr
+## Installing Jitterbound
 
-First, fetch the code for `pp_constr` from the GitHub repository.
+First, fetch the code for Jitterbound from the GitHub repository.
 
 ```bash
-git clone https://github.com/actapia/pp_constr_functions
+git clone https://github.com/actapia/jitterbound
 ```
 
 Then, `cd` into the `src` directory within the repository.
 
 ```bash
-cd pp_constr_functions/src
+cd jitterbound/src
 ```
 
 Build the script using `make`.
@@ -108,17 +108,17 @@ sudo make install
 ```
 
 Finally, connect to your database (e.g., `gisdb`) and run the following to
-install `pp_constr` into the database.
+install Jitterbound into the database.
 
 ```sql
-CREATE EXTENSION pp_constr;
+CREATE EXTENSION jitterbound;
 ```
 
 If the installation succeeded, you should be able to call the
-`dp.pp_constr_version` function.
+`dp.jitterbound_version` function.
 
 ```sql
-SELECT dp.pp_constr_version();
+SELECT dp.jitterbound_version();
 ```
 
 You should see the version number, e.g. 0.0.1, reported as the result.
