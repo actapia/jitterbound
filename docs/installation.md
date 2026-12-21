@@ -32,10 +32,10 @@ If you already have the dependencies installed, you can skip this section.
 All of the dependencies needed can be installed with APT on Ubuntu 26.04.
 
 ```bash
-sudo apt install postgresql-18 postgis git make
+sudo apt install postgresql postgis git make
 ```
 
-(Note that `tablefunc` is included in the `postgresql-18` package.)
+(Note that `tablefunc` is included with the `postgresql` package.)
 
 ### Creating a database
 

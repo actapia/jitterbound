@@ -1,6 +1,6 @@
 PGFILEDESC = "A library of functions for constrained location obfuscation"
-EXTENSION = pp_constr
-DATA = pp_constr--0.0.1.sql
+EXTENSION = jitterbound
+DATA = jitterbound--0.0.1.sql
 
 PG_CONFIG = pg_config
 PGXS := $(shell $(PG_CONFIG) --pgxs)
