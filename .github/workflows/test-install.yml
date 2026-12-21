@@ -1,0 +1,26 @@
+name: test-install
+
+on:
+  push:
+    branches-ignore:
+      - gh-pages
+    paths:
+      - '*'
+      - '!.gitignore'
+      - '!.github/workflows/**'
+      - 'tests/test_install.sh'
+      - '!*.md'
+jobs:
+  test-install-ubuntu:
+    name: Test installation on Ubuntu
+    strategy:
+      matrix:
+        os: [ubuntu-22.04, ubuntu-24.04, ubuntu-26.04]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test installation
+        run: bash tests/test_install.sh "$GITHUB_REF_NAME"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
