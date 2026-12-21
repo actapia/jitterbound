@@ -8,6 +8,7 @@ on:
       - '*'
       - '!.gitignore'
       - '!.github/workflows/**'
+      - '.github/workflows/test-install.yml'
       - 'tests/test_install.sh'
       - '!*.md'
 jobs:
