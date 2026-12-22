@@ -49,6 +49,8 @@ jobs:
           test_venv/bin/python -m pip install sqlalchemy pandas psycopg[binary]
           
       - name: Run function tests
-        run: cd tests/ && ../test_venv/bin/python -m unittest test_functions.py
+        run: >
+          cd tests/ &&
+          sudo -u postgres ../test_venv/bin/python -m unittest test_functions.py
         
 
