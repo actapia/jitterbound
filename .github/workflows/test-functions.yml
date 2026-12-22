@@ -53,8 +53,6 @@ jobs:
         run: |
           cp tests/test_functions.py /tmp
           chmod a+rx /tmp/test_functions.py
-
-      - name:
           
       - name: Run function tests
         run: >
