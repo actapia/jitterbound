@@ -44,15 +44,15 @@ jobs:
       - name: Install venv dependencies
         run: /tmp/test_venv/bin/python -m pip install jupyter
 
-      - name: Setup upterm session
-        uses: owenthereal/action-upterm@v2
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.debug_enabled }}
-
       - name: Prepare notebook and venv for use by postgres user
         run: |
           cp -r docs/tutorial /tmp
           chmod -R a+rx /tmp/tutorial/
           chmod -R a+rx /tmp/test_venv/
+
+      - name: Setup upterm session
+        uses: owenthereal/action-upterm@v2
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.debug_enabled }}          
           
       - name: Test geopandas tutorial
         run: >          
