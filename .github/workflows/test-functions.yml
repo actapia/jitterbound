@@ -26,11 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        
-      - name: Setup upterm session
-        uses: owenthereal/action-upterm@v2
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.debug_enabled }}
-        
+                
       - name: Install Jitterbound
         run: bash tests/test_install.sh "$GITHUB_REF_NAME"
         env:
@@ -48,6 +44,10 @@ jobs:
       # - name: Install dependencies in venv
       #   run: >          
       #     test_venv/bin/python -m pip install sqlalchemy pandas psycopg[binary]
+
+      - name: Setup upterm session
+        uses: owenthereal/action-upterm@v2
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.debug_enabled }}      
           
       - name: Run function tests
         run: >
