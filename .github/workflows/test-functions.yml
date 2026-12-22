@@ -1,0 +1,54 @@
+name: test-functions
+
+on:
+  push:
+    branches-ignore:
+      - gh-pages
+    paths:
+      - '*'
+      - '!.gitignore'
+      - '!.github/workflows/**'
+      - '.github/workflows/test-functions.yml'
+      - '!tests/**'
+      - 'tests/test_functions.py'
+      - '!*.md'
+      
+  workflow_dispatch:
+    inputs:
+      debug_enabled:
+        type: boolean
+        description: 'Run the build with upterm debugging enabled'
+        required: false
+        default: false
+jobs:
+  test-functions:
+    name: Perform basic function tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        
+      - name: Setup upterm session
+        uses: owenthereal/action-upterm@v2
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.debug_enabled }}
+        
+      - name: Install Jitterbound
+        run: bash tests/test_install.sh "$GITHUB_REF_NAME"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          
+      - name: Install Python venv
+        run: sudo apt install -y python3-venv
+        env:
+          NEEDRESTART_MODE: a
+          
+      - name: Create a Python virtual environment
+        run: python -m venv test_venv
+
+      - name: Install dependencies in venv
+        run: >          
+          test_venv/bin/python -m pip install sqlalchemy pandas psycopg[binary]
+          
+      - name: Run function tests
+        run: cd tests/ && ../test_venv/bin/python -m unittest test_functions.py
+        
+

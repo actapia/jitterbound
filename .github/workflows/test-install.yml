@@ -9,6 +9,7 @@ on:
       - '!.gitignore'
       - '!.github/workflows/**'
       - '.github/workflows/test-install.yml'
+      - '!tests/**'
       - 'tests/test_install.sh'
       - '!*.md'
       
