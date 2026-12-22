@@ -57,6 +57,6 @@ jobs:
         run: >          
           cd /tmp/tutorial &&
           sudo -u postgres /tmp/test_venv/bin/python -m jupyter nbconvert
-          --execute geopandas_tutorial.ipynb --to geopandas_tutorial.html
+          --execute geopandas_tutorial.ipynb --to html
         
 
