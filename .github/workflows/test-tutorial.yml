@@ -9,6 +9,7 @@ on:
       - '!.gitignore'
       - '!.github/workflows/**'
       - '.github/workflows/test-tutorial.yml'
+      - 'docs/tutorial/geopandas_tutorial.ipynb'
       - '!tests/**'
       - '!*.md'
       
