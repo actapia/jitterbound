@@ -37,13 +37,6 @@ jobs:
           sudo apt install -y python3-psycopg python3-pandas python3-sqlalchemy
         env:
           NEEDRESTART_MODE: a
-          
-      # - name: Create a Python virtual environment
-      #   run: python -m venv test_venv
-
-      # - name: Install dependencies in venv
-      #   run: >          
-      #     test_venv/bin/python -m pip install sqlalchemy pandas psycopg[binary]
 
       - name: Setup upterm session
         uses: owenthereal/action-upterm@v2

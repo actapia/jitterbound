@@ -1,0 +1,62 @@
+name: test-functions
+
+on:
+  push:
+    branches-ignore:
+      - gh-pages
+    paths:
+      - '*'
+      - '!.gitignore'
+      - '!.github/workflows/**'
+      - '.github/workflows/test-tutorial.yml'
+      - '!tests/**'
+      - '!*.md'
+      
+  workflow_dispatch:
+    inputs:
+      debug_enabled:
+        type: boolean
+        description: 'Run the build with upterm debugging enabled'
+        required: false
+        default: false
+jobs:
+  test-functions:
+    name: Test the Geopandas tutorial
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+                
+      - name: Install Jitterbound
+        run: bash tests/test_install.sh "$GITHUB_REF_NAME"
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          
+      - name: Install Python dependencies
+        run: >
+          sudo apt install -y python3-venv
+        env:
+          NEEDRESTART_MODE: a
+
+      - name: Create venv
+        run: python -m venv /tmp/test_venv
+
+      - name: Install venv dependencies
+        run: /tmp/test_venv/bin/python -m pip install jupyter
+
+      - name: Setup upterm session
+        uses: owenthereal/action-upterm@v2
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.debug_enabled }}
+
+      - name: Prepare notebook and venv for use by postgres user
+        run: |
+          cp -r docs/tutorial /tmp
+          chmod -R a+rx /tmp/tutorial/
+          chmod -R a+rx /tmp/test_venv/
+          
+      - name: Test geopandas tutorial
+        run: >          
+          cd /tmp/tutorial &&
+          sudo -u postgres /tmp/test_venv/bin/python nbconvert --execute
+          geopandas_tutorial.ipynb --to geopandas_tutorial.html
+        
+
