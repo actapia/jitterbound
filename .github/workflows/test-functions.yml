@@ -47,11 +47,18 @@ jobs:
 
       - name: Setup upterm session
         uses: owenthereal/action-upterm@v2
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.debug_enabled }}      
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.debug_enabled }}
+
+      - name: Prepare test_functions.py for use by postgres user
+        run: |
+          cp tests/test_functions.py /tmp
+          chmod a+rx /tmp/test_functions.py
+
+      - name:
           
       - name: Run function tests
         run: >
-          cd tests/ &&
+          cd /tmp &&
           sudo -u postgres python -m unittest test_functions.py
         
 
