@@ -52,6 +52,6 @@ jobs:
       - name: Run function tests
         run: >
           cd tests/ &&
-          sudo -u postgres /python -m unittest test_functions.py
+          sudo -u postgres python -m unittest test_functions.py
         
 
