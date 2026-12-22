@@ -56,8 +56,7 @@ jobs:
           
       - name: Test geopandas tutorial
         run: >          
-          cd /tmp/tutorial &&
           sudo -u postgres /tmp/test_venv/bin/python -m jupyter execute
-          geopandas_tutorial.ipynb
+          /tmp/tutorial/geopandas_tutorial.ipynb
         
 
