@@ -38,7 +38,7 @@ jobs:
           
       - name: Install Python dependencies
         run: >
-          sudo apt install -y python3-psycopgc python3-pandas python3-sqlalchemy
+          sudo apt install -y python3-psycopg python3-pandas python3-sqlalchemy
         env:
           NEEDRESTART_MODE: a
           
