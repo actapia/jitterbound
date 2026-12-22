@@ -47,8 +47,8 @@ jobs:
       - name: Prepare notebook and venv for use by postgres user
         run: |
           cp -r docs/tutorial /tmp
-          chmod -R a+rx /tmp/tutorial/
-          chmod -R a+rx /tmp/test_venv/
+          chmod -R a+rwx /tmp/tutorial/
+          chmod -R a+rwx /tmp/test_venv/
 
       - name: Setup upterm session
         uses: owenthereal/action-upterm@v2
