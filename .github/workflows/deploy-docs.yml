@@ -26,7 +26,7 @@ jobs:
       - name: Install mkdocs and friends
         run: >
           pip install properdocs mkdocs-material mike mkdocs-macros-plugin
-          mkdocstrings[python] mkdocs-autoapi
+          mkdocstrings[python] mkdocs-autoapi mkdocs-include-dir-to-nav
       - name: Set default version
         run: mike set-default --allow-undefined dev
       - name: Try build with strict
