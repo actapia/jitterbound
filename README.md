@@ -7,6 +7,10 @@ to a bounding polygon. Jitterbound enables protection of individuals' privacy
 while retaining the usefulness of point data, allowing for analyses (such as
 clustering) that would not be practical with aggregated data.
 
+Jitterbound provides documentation viewable directly from this repository, but
+documentation is also available in the form of a searchable [GitHub
+site](https://actapia.github.io/jitterbound).
+
 ## Getting started
 
 Download this repository on the system hosting the PostgreSQL cluster and run
@@ -25,7 +29,14 @@ run
 CREATE EXTENSION jitterbound;
 ```
 
-In the `psql` client, you can then list the available functions with
+To check that Jitterbound has been installed, run the
+[`jitterbound_version`](docs/functions/jitterbound_version.md) function.
+
+```sql
+SELECT dp.jitterbound_version();
+```
+
+In the `psql` client, you can also list the available functions with
 
 ```sql
 \dx+ jitterbound

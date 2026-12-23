@@ -1,0 +1,26 @@
+site_name: Jitterbound user guide
+repo_url: https://github.com/actapia/jitterbound
+plugins:
+  - mike:
+      canonical_version: 'latest'
+      version_selector: true
+  - search
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.arithmatex:
+      generic: true
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+theme:
+    name: material
+    features:
+        - content.code.copy
+extra:
+  version:
+    provider: mike
+    alias: true
