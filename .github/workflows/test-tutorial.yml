@@ -9,8 +9,10 @@ on:
       - '!.gitignore'
       - '!.github/workflows/**'
       - '.github/workflows/test-tutorial.yml'
+      - '!docs/**'      
       - 'docs/tutorial/geopandas_tutorial.ipynb'
       - '!tests/**'
+      - 'properdocs.yml'
       - '!*.md'
       
   workflow_dispatch:

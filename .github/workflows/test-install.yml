@@ -10,7 +10,9 @@ on:
       - '!.github/workflows/**'
       - '.github/workflows/test-install.yml'
       - '!tests/**'
+      - '!docs/**'
       - 'tests/test_install.sh'
+      - 'properdocs.yml'
       - '!*.md'
       
   workflow_dispatch:

@@ -11,6 +11,8 @@ on:
       - '.github/workflows/test-functions.yml'
       - '!tests/**'
       - 'tests/test_functions.py'
+      - '!docs/**'
+      - 'properdocs.yml'
       - '!*.md'
       
   workflow_dispatch:
