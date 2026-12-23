@@ -60,7 +60,7 @@ multiple times and taking the most distant point.
 
 ## See also
 
-* [`pp_donut`](pp_donunt.md), which selects just one displacement vector instead
+* [`pp_donut`](pp_donut.md), which selects just one displacement vector instead
   of `n`, equivalent to setting `n` to `1`.
 * [`pp_nrand`](pp_nrand.md), which uses only a maximum distance, equivalent to `pp_ndonut`
   with `inner_radius` set to `0`.

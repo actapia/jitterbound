@@ -2,7 +2,7 @@
 
 This guide aims to provide a more thorough explanation of the installation
 process for the Jitterbound PostgreSQL extension than the one provided in the
-["Getting Started"](../README.md#getting-started) section of the main README.
+"Getting Started" section of the main README.
 
 If anything in this guide is unclear, or if you are still having difficulty
 installing the software after reading the guide, please feel free to ask for

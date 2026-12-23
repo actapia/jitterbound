@@ -52,6 +52,6 @@ radius instead of on the circle.
 * [`pp_donut`](pp_donut.md), which displaces geometries within an annulus with
 given inner and outer radii. In principle, `pp_donut` is equivalent to
 `pp_rand_dir` when the inner and outer radii are the same.
-* [`pp_radial_gaussian`](pp_radial_gaussian), which also displaces geometries at
-an angle chosen uniformly from $[0, 2\pi)$ but also selects a distance randomly
-using a Gaussian distribution.
+* [`pp_radial_gaussian`](pp_radial_gaussian.md), which also displaces geometries
+at an angle chosen uniformly from $[0, 2\pi)$ but also selects a distance
+randomly using a Gaussian distribution.

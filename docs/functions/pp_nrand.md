@@ -54,7 +54,7 @@ vector.
 
 The NRand method is described in [Wightman et
 al.](https://doi.org/10.1109/LatinCOM.2011.6107399) as an extension to the [Rand
-method](rand.md) originally described in [Armstrong, Rushton, and
+method](pp_rand.md) originally described in [Armstrong, Rushton, and
 Zimmerman](https://doi.org/10.1002/\(SICI\)1097-0258\(19990315\)18:5%3C497::AID-SIM45%3E3.0.CO;2-%23).
 
 ## See also
