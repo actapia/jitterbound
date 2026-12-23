@@ -27,7 +27,7 @@ theme:
       primary: grey
       accent: blue
     logo: images/logo.svg
-    favicon: images/logo.svg
+    favicon: images/favicon.svg
     features:
         - content.code.copy
 extra:
