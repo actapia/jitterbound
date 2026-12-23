@@ -28,7 +28,7 @@ jobs:
           pip install properdocs mkdocs-material mike mkdocs-macros-plugin
           mkdocstrings[python] mkdocs-autoapi
       - name: Set default version
-        run: mike set-default --allow-undefined latest
+        run: mike set-default --allow-undefined dev
       - name: Try build with strict
         run: properdocs build --strict
       - name: Deploy development
