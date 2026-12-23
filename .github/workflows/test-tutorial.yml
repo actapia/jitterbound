@@ -12,7 +12,7 @@ on:
       - '!docs/**'      
       - 'docs/tutorial/geopandas_tutorial.ipynb'
       - '!tests/**'
-      - 'properdocs.yml'
+      - '!properdocs.yml'
       - '!*.md'
       
   workflow_dispatch:

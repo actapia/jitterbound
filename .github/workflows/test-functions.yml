@@ -12,7 +12,7 @@ on:
       - '!tests/**'
       - 'tests/test_functions.py'
       - '!docs/**'
-      - 'properdocs.yml'
+      - '!properdocs.yml'
       - '!*.md'
       
   workflow_dispatch:

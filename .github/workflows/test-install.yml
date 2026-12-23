@@ -12,7 +12,7 @@ on:
       - '!tests/**'
       - '!docs/**'
       - 'tests/test_install.sh'
-      - 'properdocs.yml'
+      - '!properdocs.yml'
       - '!*.md'
       
   workflow_dispatch:
